@@ -3,8 +3,8 @@
 
 
 2 **Una captura a 360 px y otra a 1200 px**
-[Vista a 360 px] (/capturas/captura360.png)
-[Vista a 1200 px] (/capturas/captura1200.png)
+[Vista a 360 px] (capturas/captura360.png)
+[Vista a 1200 px] (capturas/captura1200.png)
 
 
 3 **Qué haría falta cambiar en tu HTML si el profesor te pide pasar a 6 columnas en xl, y por qué con row-cols es más fácil que con col-* en cada columna.** 
