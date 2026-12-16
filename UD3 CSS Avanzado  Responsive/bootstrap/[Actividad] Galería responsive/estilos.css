@@ -1,0 +1,42 @@
+body{
+    margin: 0;
+    background-color: orangered;
+    color: orangered;
+    font-family:  system-ui, -apple-system, sans-serif;
+}
+.cabecera {
+    background-color:peachpuff;
+    color: black;
+    padding: 16px;
+    text-align: center;
+}
+.cabecera p{
+    margin: 8px;
+}
+.principal{
+    padding: 24px;
+}
+.tarjeta{
+    height: 100%;
+    background-color: white;
+    border: 1px solid lightskyblue;
+    box-shadow: 0 2px 6px ;
+    padding: 12px;
+}
+.tarjeta img {
+  max-width: 100%;
+}
+.tarjeta h2{
+    color: salmon;
+    text-align: center;
+}
+.bloque-cierre{
+    text-align: center;
+    padding: 16px;
+}
+.pie{
+    background-color: peachpuff;
+    color: black;
+    padding: 16px;
+    text-align: center;
+}
